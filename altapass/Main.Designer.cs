@@ -61,6 +61,9 @@ namespace altapass
             this.tabPage2 = new System.Windows.Forms.TabPage();
             this.panel3 = new System.Windows.Forms.Panel();
             this.groupBox3 = new System.Windows.Forms.GroupBox();
+            this.panel4 = new System.Windows.Forms.Panel();
+            this.rbBase = new System.Windows.Forms.RadioButton();
+            this.rbUsuario = new System.Windows.Forms.RadioButton();
             this.txtUsuarioPrueba = new System.Windows.Forms.TextBox();
             this.cbxSemillaSimulador = new System.Windows.Forms.ComboBox();
             this.label8 = new System.Windows.Forms.Label();
@@ -68,9 +71,6 @@ namespace altapass
             this.btnGenerar = new System.Windows.Forms.Button();
             this.txtDetalleSimulador = new System.Windows.Forms.TextBox();
             this.label6 = new System.Windows.Forms.Label();
-            this.rbUsuario = new System.Windows.Forms.RadioButton();
-            this.panel4 = new System.Windows.Forms.Panel();
-            this.rbBase = new System.Windows.Forms.RadioButton();
             this.groupBox1.SuspendLayout();
             this.gbUsuario.SuspendLayout();
             this.panel1.SuspendLayout();
@@ -419,6 +419,37 @@ namespace altapass
             this.groupBox3.TabStop = false;
             this.groupBox3.Text = "Prueba";
             // 
+            // panel4
+            // 
+            this.panel4.Controls.Add(this.rbBase);
+            this.panel4.Controls.Add(this.rbUsuario);
+            this.panel4.Location = new System.Drawing.Point(433, 19);
+            this.panel4.Name = "panel4";
+            this.panel4.Size = new System.Drawing.Size(118, 53);
+            this.panel4.TabIndex = 20;
+            // 
+            // rbBase
+            // 
+            this.rbBase.AutoSize = true;
+            this.rbBase.Location = new System.Drawing.Point(3, 26);
+            this.rbBase.Name = "rbBase";
+            this.rbBase.Size = new System.Drawing.Size(100, 17);
+            this.rbBase.TabIndex = 20;
+            this.rbBase.Text = "Base de prueba";
+            this.rbBase.UseVisualStyleBackColor = true;
+            this.rbBase.CheckedChanged += new System.EventHandler(this.rbBase_CheckedChanged);
+            // 
+            // rbUsuario
+            // 
+            this.rbUsuario.AutoSize = true;
+            this.rbUsuario.Location = new System.Drawing.Point(3, 3);
+            this.rbUsuario.Name = "rbUsuario";
+            this.rbUsuario.Size = new System.Drawing.Size(112, 17);
+            this.rbUsuario.TabIndex = 19;
+            this.rbUsuario.Text = "Usuario de prueba";
+            this.rbUsuario.UseVisualStyleBackColor = true;
+            this.rbUsuario.CheckedChanged += new System.EventHandler(this.rbUsuario_CheckedChanged);
+            // 
             // txtUsuarioPrueba
             // 
             this.txtUsuarioPrueba.Location = new System.Drawing.Point(109, 21);
@@ -499,37 +530,6 @@ namespace altapass
             this.label6.TabIndex = 11;
             this.label6.Text = "Detalle proceso";
             // 
-            // rbUsuario
-            // 
-            this.rbUsuario.AutoSize = true;
-            this.rbUsuario.Location = new System.Drawing.Point(3, 3);
-            this.rbUsuario.Name = "rbUsuario";
-            this.rbUsuario.Size = new System.Drawing.Size(112, 17);
-            this.rbUsuario.TabIndex = 19;
-            this.rbUsuario.Text = "Usuario de prueba";
-            this.rbUsuario.UseVisualStyleBackColor = true;
-            this.rbUsuario.CheckedChanged += new System.EventHandler(this.rbUsuario_CheckedChanged);
-            // 
-            // panel4
-            // 
-            this.panel4.Controls.Add(this.rbBase);
-            this.panel4.Controls.Add(this.rbUsuario);
-            this.panel4.Location = new System.Drawing.Point(433, 19);
-            this.panel4.Name = "panel4";
-            this.panel4.Size = new System.Drawing.Size(118, 53);
-            this.panel4.TabIndex = 20;
-            // 
-            // rbBase
-            // 
-            this.rbBase.AutoSize = true;
-            this.rbBase.Location = new System.Drawing.Point(3, 26);
-            this.rbBase.Name = "rbBase";
-            this.rbBase.Size = new System.Drawing.Size(100, 17);
-            this.rbBase.TabIndex = 20;
-            this.rbBase.Text = "Base de prueba";
-            this.rbBase.UseVisualStyleBackColor = true;
-            this.rbBase.CheckedChanged += new System.EventHandler(this.rbBase_CheckedChanged);
-            // 
             // Main
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -541,7 +541,7 @@ namespace altapass
             this.MaximizeBox = false;
             this.Name = "Main";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "Altapass v1.06 (30/05/24)";
+            this.Text = "Altapass v1.09 (21/11/25)";
             this.Load += new System.EventHandler(this.Main_Load);
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
